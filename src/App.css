@@ -1,0 +1,120 @@
+/* Fondo general */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0d0d0d;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+/* Título principal */
+h1 {
+  text-align: center;
+  color: #00e1ff;
+  margin-top: 30px;
+  font-size: 2.5rem;
+}
+
+/* Barra de búsqueda */
+input {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  width: 300px;
+  background-color: #1c1c1c;
+  color: white;
+}
+
+/* Contenedor de tarjetas */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Tarjeta base */
+.card {
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.2s ease, background-color 0.3s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  background-color: #1a1a1a;
+}
+
+/* Imagen */
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin: 10px auto;
+}
+
+/* Nombre */
+.card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+/* Nivel */
+.card p {
+  margin: 5px 0 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Hover efecto */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 255, 255, 0.3);
+}
+
+/* Colores por nivel */
+.card[data-level="In Training"] {
+  background-color: #2c2f3a;
+  border-left: 5px solid #00d1ff;
+}
+
+.card[data-level="Rookie"] {
+  background-color: #1d3a2c;
+  border-left: 5px solid #33ff66;
+}
+
+.card[data-level="Champion"] {
+  background-color: #392d1e;
+  border-left: 5px solid #ffa500;
+}
+
+.card[data-level="Ultimate"] {
+  background-color: #3a1d2f;
+  border-left: 5px solid #ff3399;
+}
+
+.card[data-level="Mega"] {
+  background-color: #2e2a3f;
+  border-left: 5px solid #a066ff;
+}
+
+.card[data-level="Armor"] {
+  background-color: #2f1c3a;
+  border-left: 5px solid #ffd700;
+}
+
+/* Sin resultados */
+.not-found {
+  text-align: center;
+  color: #ff4d4d;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-top: 20px;
+}
+
+
